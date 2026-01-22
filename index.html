@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Webstudio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+      integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-bar">
+        <a href="./index.html" class="logo">
+          <span class="logo__accent">Web</span>studio
+        </a>
+        <nav class="header-bar__nav">
+          <ul class="nav-bar">
+            <li>
+              <a href="./index.html" class="nav-link nav-link--current"
+                >Studio</a
+              >
+            </li>
+            <li><a href="" class="nav-link">Portfolio</a></li>
+            <li><a href="" class="nav-link">Contacts</a></li>
+          </ul>
+        </nav>
+        <address>
+          <ul class="contact-bar">
+            <li>
+              <a href="mailto:info@devstudio.com" class="contact-link"
+                >info@devstudio.com</a
+              >
+            </li>
+            <li>
+              <a href="tel:+110001111111" class="contact-link"
+                >+11 (000) 111-11-11</a
+              >
+            </li>
+          </ul>
+        </address>
+      </div>
+    </header>
+
+    <main>
+      <section class="section hero-section">
+        <div class="container hero-banner">
+          <h1 class="page-title hero-banner__title">
+            Effective Solutions for Your Business
+          </h1>
+          <button class="hero-banner__button" type="button" data-modal-open>
+            Order Service
+          </button>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2 class="visually-hidden">Our Features</h2>
+          <ul class="feature-list">
+            <li>
+              <div class="feature-image">
+                <svg class="feature-icon" width="64px" height="64px">
+                  <use href="./images/icons.svg#icon-strategy"></use>
+                </svg>
+              </div>
+              <h3 class="feature-title">Strategy</h3>
+              <p>
+                Our goal is to identify the business problem to walk away with
+                the perfect and creative solution.
+              </p>
+            </li>
+            <li>
+              <div class="feature-image">
+                <svg class="feature-icon" width="64px" height="64px">
+                  <use href="./images/icons.svg#icon-punctuality"></use>
+                </svg>
+              </div>
+              <h3 class="feature-title">Punctuality</h3>
+              <p>
+                Bring the key message to the brand's audience for the best price
+                within the shortest possible time.
+              </p>
+            </li>
+            <li>
+              <div class="feature-image">
+                <svg class="feature-icon" width="64px" height="64px">
+                  <use href="./images/icons.svg#icon-diligence"></use>
+                </svg>
+              </div>
+              <h3 class="feature-title">Diligence</h3>
+              <p>
+                Research and confirm brands with the strongest digital growth
+                opportunities and minimize risk.
+              </p>
+            </li>
+            <li>
+              <div class="feature-image">
+                <svg class="feature-icon" width="64px" height="64px">
+                  <use href="./images/icons.svg#icon-technologies"></use>
+                </svg>
+              </div>
+              <h3 class="feature-title">Technologies</h3>
+              <p>
+                Design practice focused on digital experiences. We bring forth a
+                deep passion for problem-solving.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section team-section">
+        <div class="container">
+          <h2 class="section-title">Our Team</h2>
+          <ul class="team-member-list">
+            <li class="team-member">
+              <img
+                src="./images/team/mark_guerrero.jpg"
+                alt="Photo of Mark Guerrero, Webstudios product designer"
+                class="team-member__photo"
+                width="264"
+                height="260"
+              />
+              <div class="team-member__plague">
+                <h3 class="team-member__name">Mark Guerrero</h3>
+                <p class="team-member__position">Product Designer</p>
+                <ul class="team-member__socials">
+                  <li>
+                    <a href="" class="team-member__social-link">
+                      <svg
+                        width="16"
+                        height="16"
+                        class="team-member__social-link-icon"
+                      >
+                        <use href="./images/icons.svg#icon-instagram"></use>
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="" class="team-member__social-link">
+                      <svg
+                        width="16"
+                        height="16"
+                        class="team-member__social-link-icon"
+                      >
+                        <use href="./images/icons.svg#icon-twitter"></use>
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="" class="team-member__social-link">
+                      <svg
+                        width="16"
+                        height="16"
+                        class="team-member__social-link-icon"
+                      >
+                        <use href="./images/icons.svg#icon-facebook"></use>
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="" class="team-member__social-link">
+                      <svg
+                        width="16"
+                        height="16"
+                        class="team-member__social-link-icon"
+                      >
+                        <use href="./images/icons.svg#icon-linkedin"></use>
+                      </svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li class="team-member">
+              <img
+                src="./images/team/tom_ford.jpg"
+                alt="Photo of Tom Ford, Webstudios frontend developer"
+                class="team-member__photo"
+                width="264"
+                height="260"
+              />
+              <div class="team-member__plague">
+                <h3 class="team-member__name">Tom Ford</h3>
+                <p class="team-member__position">Frontend Developer</p>
+                <ul class="team-member__socials">
+                  <li>
+                    <a href="" class="team-member__social-link">
+                      <svg
+                        width="16"
+                        height="16"
+                        class="team-member__social-link-icon"
+                      >
+                        <use href="./images/icons.svg#icon-instagram"></use>
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="" class="team-member__social-link">
+                      <svg
+                        width="16"
+                        height="16"
+                        class="team-member__social-link-icon"
+                      >
+                        <use href="./images/icons.svg#icon-twitter"></use>
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="" class="team-member__social-link">
+                      <svg
+                        width="16"
+                        height="16"
+                        class="team-member__social-link-icon"
+                      >
+                        <use href="./images/icons.svg#icon-facebook"></use>
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="" class="team-member__social-link">
+                      <svg
+                        width="16"
+                        height="16"
+                        class="team-member__social-link-icon"
+                      >
+                        <use href="./images/icons.svg#icon-linkedin"></use>
+                      </svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li class="team-member">
+              <img
+                src="./images/team/camila_garcia.jpg"
+                alt="Photo of Camila Garcia, Webstudios marketing manager"
+                class="team-member__photo"
+                width="264"
+                height="260"
+              />
+              <div class="team-member__plague">
+                <h3 class="team-member__name">Camila Garcia</h3>
+                <p class="team-member__position">Marketing</p>
+                <ul class="team-member__socials">
+                  <li>
+                    <a href="" class="team-member__social-link">
+                      <svg
+                        width="16"
+                        height="16"
+                        class="team-member__social-link-icon"
+                      >
+                        <use href="./images/icons.svg#icon-instagram"></use>
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="" class="team-member__social-link">
+                      <svg
+                        width="16"
+                        height="16"
+                        class="team-member__social-link-icon"
+                      >
+                        <use href="./images/icons.svg#icon-twitter"></use>
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="" class="team-member__social-link">
+                      <svg
+                        width="16"
+                        height="16"
+                        class="team-member__social-link-icon"
+                      >
+                        <use href="./images/icons.svg#icon-facebook"></use>
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="" class="team-member__social-link">
+                      <svg
+                        width="16"
+                        height="16"
+                        class="team-member__social-link-icon"
+                      >
+                        <use href="./images/icons.svg#icon-linkedin"></use>
+                      </svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li class="team-member">
+              <img
+                src="./images/team/daniel_wilson.jpg"
+                alt="Photo of Daniel Wilson, Webstudios UI designer"
+                class="team-member__photo"
+                width="264"
+                height="260"
+              />
+              <div class="team-member__plague">
+                <h3 class="team-member__name">Daniel Wilson</h3>
+                <p class="team-member__position">UI Designer</p>
+                <ul class="team-member__socials">
+                  <li>
+                    <a href="" class="team-member__social-link">
+                      <svg
+                        width="16"
+                        height="16"
+                        class="team-member__social-link-icon"
+                      >
+                        <use href="./images/icons.svg#icon-instagram"></use>
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="" class="team-member__social-link">
+                      <svg
+                        width="16"
+                        height="16"
+                        class="team-member__social-link-icon"
+                      >
+                        <use href="./images/icons.svg#icon-twitter"></use>
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="" class="team-member__social-link">
+                      <svg
+                        width="16"
+                        height="16"
+                        class="team-member__social-link-icon"
+                      >
+                        <use href="./images/icons.svg#icon-facebook"></use>
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="" class="team-member__social-link">
+                      <svg
+                        width="16"
+                        height="16"
+                        class="team-member__social-link-icon"
+                      >
+                        <use href="./images/icons.svg#icon-linkedin"></use>
+                      </svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title">Our Portfolio</h2>
+          <ul class="portfolio-list">
+            <li class="portfolio-project">
+              <div class="portfolio-project__thumb">
+                <img
+                  src="./images/portfolio/banking_app.jpg"
+                  alt="Illustration of the Banking App"
+                  class="portfolio-project__thumb-image"
+                  width="360"
+                  height="300"
+                />
+                <p class="portfolio-project__thumb-description">
+                  14 Stylish and User-Friendly App Design Concepts · Task
+                  Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
+                  · Cloud Storage App
+                </p>
+              </div>
+              <div class="portfolio-project__plague">
+                <h3 class="portfolio-project__title">Banking App</h3>
+                <p class="portfolio-project__type">App</p>
+              </div>
+            </li>
+
+            <li class="portfolio-project">
+              <div class="portfolio-project__thumb">
+                <img
+                  src="./images/portfolio/cashless_payment.jpg"
+                  alt="Photo of cashless payment being made"
+                  class="portfolio-project__thumb-image"
+                  width="360"
+                  height="300"
+                />
+                <p class="portfolio-project__thumb-description">
+                  14 Stylish and User-Friendly App Design Concepts · Task
+                  Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
+                  · Cloud Storage App
+                </p>
+              </div>
+              <div class="portfolio-project__plague">
+                <h3 class="portfolio-project__title">Cashless Payment</h3>
+                <p class="portfolio-project__type">Marketing</p>
+              </div>
+            </li>
+
+            <li class="portfolio-project">
+              <div class="portfolio-project__thumb">
+                <img
+                  src="./images/portfolio/meditation_app.jpg"
+                  alt="Illustration of the Meditation App on a laptop and smartphone"
+                  class="portfolio-project__thumb-image"
+                  width="360"
+                  height="300"
+                />
+                <p class="portfolio-project__thumb-description">
+                  14 Stylish and User-Friendly App Design Concepts · Task
+                  Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
+                  · Cloud Storage App
+                </p>
+              </div>
+              <div class="portfolio-project__plague">
+                <h3 class="portfolio-project__title">Meditation App</h3>
+                <p class="portfolio-project__type">App</p>
+              </div>
+            </li>
+
+            <li class="portfolio-project">
+              <div class="portfolio-project__thumb">
+                <img
+                  src="./images/portfolio/taxi_service.jpg"
+                  alt="Photo of a car dashboard"
+                  class="portfolio-project__thumb-image"
+                  width="360"
+                  height="300"
+                />
+                <p class="portfolio-project__thumb-description">
+                  14 Stylish and User-Friendly App Design Concepts · Task
+                  Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
+                  · Cloud Storage App
+                </p>
+              </div>
+              <div class="portfolio-project__plague">
+                <h3 class="portfolio-project__title">Taxi Service</h3>
+                <p class="portfolio-project__type">Marketing</p>
+              </div>
+            </li>
+
+            <li class="portfolio-project">
+              <div class="portfolio-project__thumb">
+                <img
+                  src="./images/portfolio/screen_illustrations.jpg"
+                  alt="Illustration on multiple smartphone backgrounds"
+                  class="portfolio-project__thumb-image"
+                  width="360"
+                  height="300"
+                />
+                <p class="portfolio-project__thumb-description">
+                  14 Stylish and User-Friendly App Design Concepts · Task
+                  Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
+                  · Cloud Storage App
+                </p>
+              </div>
+              <div class="portfolio-project__plague">
+                <h3 class="portfolio-project__title">Screen Illustrations</h3>
+                <p class="portfolio-project__type">Design</p>
+              </div>
+            </li>
+
+            <li class="portfolio-project">
+              <div class="portfolio-project__thumb">
+                <img
+                  src="./images/portfolio/online_courses.jpg"
+                  alt="Photo of a person watching a video on a smartphone"
+                  class="portfolio-project__thumb-image"
+                  width="360"
+                  height="300"
+                />
+                <p class="portfolio-project__thumb-description">
+                  14 Stylish and User-Friendly App Design Concepts · Task
+                  Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
+                  · Cloud Storage App
+                </p>
+              </div>
+              <div class="portfolio-project__plague">
+                <h3 class="portfolio-project__title">Online Courses</h3>
+                <p class="portfolio-project__type">Marketing</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <div class="container page-footer-container">
+        <div class="footer__about-block">
+          <a href="./index.html" class="logo logo--dark page-footer__logo">
+            <span class="logo__accent">Web</span>studio
+          </a>
+          <p class="page-footer__text">
+            Increase the flow of customers and sales for your business with
+            digital marketing & growth solutions.
+          </p>
+        </div>
+        <div class="footer__socials-block">
+          <p class="page-footer__section-title">Social media</p>
+          <ul class="page-footer__socials">
+            <li>
+              <a href="" class="page-footer__social-link">
+                <svg
+                  width="24"
+                  height="24"
+                  class="page-footer__social-link-icon"
+                >
+                  <use href="./images/icons.svg#icon-instagram"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="" class="page-footer__social-link">
+                <svg
+                  width="24"
+                  height="24"
+                  class="page-footer__social-link-icon"
+                >
+                  <use href="./images/icons.svg#icon-twitter"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="" class="page-footer__social-link">
+                <svg
+                  width="24"
+                  height="24"
+                  class="page-footer__social-link-icon"
+                >
+                  <use href="./images/icons.svg#icon-facebook"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="" class="page-footer__social-link">
+                <svg
+                  width="24"
+                  height="24"
+                  class="page-footer__social-link-icon"
+                >
+                  <use href="./images/icons.svg#icon-linkedin"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__subscribe-block">
+          <p class="page-footer__section-title">Subscribe</p>
+          <form class="subscribe-form form--dark-theme">
+            <label class="form-label subscribe-form__email">
+              <span class="visually-hidden">E-mail</span>
+              <input
+                type="email"
+                name="subscribe-email"
+                id="subscribe-email"
+                class="form-input subscribe-form__input"
+                placeholder="E-mail"
+              />
+            </label>
+            <button
+              type="submit"
+              class="form-button form-button--small subscribe-form__button"
+            >
+              Subscribe
+              <svg width="24" height="24" class="form-button__icon">
+                <use href="./images/icons.svg#icon-send"></use>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </footer>
+
+    <div class="overlay" data-modal>
+      <div class="modal">
+        <button class="modal__close-btn" data-modal-close>
+          <svg width="8" height="8" class="modal_close-icon">
+            <use href="./images/icons.svg#icon-close-btn"></use>
+          </svg>
+        </button>
+        <form class="contact-form">
+          <h2 class="contact-form__title">
+            Leave your contacts and we will call you back
+          </h2>
+          <div class="contact-form__fields">
+            <label class="form-label">
+              <span class="form-label-text">Name</span>
+              <span class="form-input-wrapper">
+                <span class="form-input-icon">
+                  <svg width="18" height="24">
+                    <use href="./images/icons.svg#icon-name"></use>
+                  </svg>
+                </span>
+                <input
+                  type="text"
+                  name="client-name"
+                  id="client-name"
+                  class="form-input"
+                  required
+                />
+              </span>
+            </label>
+            <label class="form-label">
+              <span class="form-label-text">Phone</span>
+              <span class="form-input-wrapper">
+                <span class="form-input-icon">
+                  <svg width="18" height="24">
+                    <use href="./images/icons.svg#icon-phone"></use>
+                  </svg>
+                </span>
+                <input
+                  type="tel"
+                  name="client-tel"
+                  id="client-tel"
+                  class="form-input"
+                />
+              </span>
+            </label>
+            <label class="form-label">
+              <span class="form-label-text">Email</span>
+              <span class="form-input-wrapper">
+                <span class="form-input-icon">
+                  <svg width="18" height="24">
+                    <use href="./images/icons.svg#icon-mail"></use>
+                  </svg>
+                </span>
+                <input
+                  type="email"
+                  name="client-email"
+                  id="client-email"
+                  class="form-input"
+                />
+              </span>
+            </label>
+            <label class="form-label">
+              <span class="form-label-text">Comment</span>
+              <textarea
+                class="form-input contact-form__comment"
+                name="client-comment"
+                id="client-comment"
+                placeholder="Text input"
+              ></textarea>
+            </label>
+          </div>
+          <label class="form-label contact-form__accept">
+            <input
+              type="checkbox"
+              name="client-terms-acceptance"
+              id="client-terms-acceptance"
+              class="form-checkbox visually-hidden"
+            />
+            <span class="form-checkbox-decor">
+              <svg width="10" height="8">
+                <use href="./images/icons.svg#icon-check"></use>
+              </svg>
+            </span>
+            <span class="form__accept-text">
+              I accept the terms and conditions of the
+              <a href="">Privacy Policy</a>
+            </span>
+          </label>
+          <button type="submit" class="form-button">Send</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="./js/modal.js"></script>
+  </body>
+</html>
