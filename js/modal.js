@@ -1,18 +1,20 @@
 (() => {
   const refs = {
     // Додати атрибут data-modal-open на кнопку відкриття
-    openModalBtn: document.querySelector("[data-modal-open]"),
+    openModalBtn: Object.fromEntries(Array.from(document.querySelectorAll("[data-modal-open]")).map(x => [x.dataset.modalOpen, x])),
     // Додати атрибут data-modal-close на кнопку закриття
-    closeModalBtn: document.querySelector("[data-modal-close]"),
+    closeModalBtn: Object.fromEntries(Array.from(document.querySelectorAll("[data-modal-close]")).map(x => [x.dataset.modalClose, x])),
     // Додати атрибут data-modal на бекдроп модалки
-    modal: document.querySelector("[data-modal]"),
+    modal: Array.from(document.querySelectorAll("[data-modal]")).map(x => [x.dataset.modal, x]),
   };
 
-  refs.openModalBtn.addEventListener("click", toggleModal);
-  refs.closeModalBtn.addEventListener("click", toggleModal);
+  refs.modal.forEach((m) => {
+    refs.openModalBtn[m[0]]?.addEventListener("click", toggleModal.bind(undefined, m[1]));
+    refs.closeModalBtn[m[0]]?.addEventListener("click", toggleModal.bind(undefined, m[1]));
+  });
 
-  function toggleModal() {
+  function toggleModal(modal) {
     // is-open це клас який буде додаватися/забиратися на бекдроп при натисканні на кнопки
-    refs.modal.classList.toggle("is-open");
+    modal.classList.toggle("is-open");
   }
 })();

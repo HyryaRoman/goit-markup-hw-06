@@ -26,31 +26,112 @@
         <a href="./index.html" class="logo">
           <span class="logo__accent">Web</span>studio
         </a>
-        <nav class="header-bar__nav">
-          <ul class="nav-bar">
-            <li>
-              <a href="./index.html" class="nav-link nav-link--current"
-                >Studio</a
-              >
-            </li>
-            <li><a href="" class="nav-link">Portfolio</a></li>
-            <li><a href="" class="nav-link">Contacts</a></li>
-          </ul>
-        </nav>
-        <address>
-          <ul class="contact-bar">
-            <li>
-              <a href="mailto:info@devstudio.com" class="contact-link"
-                >info@devstudio.com</a
-              >
-            </li>
-            <li>
-              <a href="tel:+110001111111" class="contact-link"
-                >+11 (000) 111-11-11</a
-              >
-            </li>
-          </ul>
-        </address>
+        <div class="header__mobile-nav">
+          <button
+            type="button"
+            class="mobile-nav__open-btn"
+            data-modal-open="mobile-nav"
+          >
+            <svg width="16.8" height="14.4" class="mobile-nav__open-btn-icon">
+              <use href="./images/icons.svg#icon-menu"></use>
+            </svg>
+          </button>
+          <div class="mobile-nav__popup" data-modal="mobile-nav">
+            <button
+              type="button"
+              class="close-btn mobile-nav__close-btn"
+              data-modal-close="mobile-nav"
+            >
+              <svg width="8" height="8" class="close-btn__icon">
+                <use href="./images/icons.svg#icon-close-btn"></use>
+              </svg>
+            </button>
+            <nav class="mobile-nav__nav">
+              <ul class="mobile-nav__nav-bar">
+                <li>
+                  <a href="./index.html" class="nav-link nav-link--current"
+                    >Studio</a
+                  >
+                </li>
+                <li><a href="" class="nav-link">Portfolio</a></li>
+                <li><a href="" class="nav-link">Contacts</a></li>
+              </ul>
+            </nav>
+            <address class="mobile-nav__contacts">
+              <ul class="mobile-nav__contact-list">
+                <li>
+                  <a
+                    href="mailto:info@devstudio.com"
+                    class="contact-link contact-link--accent"
+                    >info@devstudio.com</a
+                  >
+                </li>
+                <li>
+                  <a href="tel:+110001111111" class="contact-link"
+                    >+11 (000) 111-11-11</a
+                  >
+                </li>
+              </ul>
+            </address>
+            <ul class="socials mobile-nav__socials">
+              <li>
+                <a href="" class="socials__link">
+                  <svg width="24" height="24" class="socials__icon">
+                    <use href="./images/icons.svg#icon-instagram"></use>
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a href="" class="socials__link">
+                  <svg width="24" height="24" class="socials__icon">
+                    <use href="./images/icons.svg#icon-twitter"></use>
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a href="" class="socials__link">
+                  <svg width="24" height="24" class="socials__icon">
+                    <use href="./images/icons.svg#icon-facebook"></use>
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a href="" class="socials__link">
+                  <svg width="24" height="24" class="socials__icon">
+                    <use href="./images/icons.svg#icon-linkedin"></use>
+                  </svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="header__desktop-nav visually-hidden">
+          <nav class="desktop-nav__nav">
+            <ul class="desktop-nav__nav-bar">
+              <li>
+                <a href="./index.html" class="nav-link nav-link--current"
+                  >Studio</a
+                >
+              </li>
+              <li><a href="" class="nav-link">Portfolio</a></li>
+              <li><a href="" class="nav-link">Contacts</a></li>
+            </ul>
+          </nav>
+          <address>
+            <ul class="desktop-nav__contact-bar">
+              <li>
+                <a href="mailto:info@devstudio.com" class="contact-link"
+                  >info@devstudio.com</a
+                >
+              </li>
+              <li>
+                <a href="tel:+110001111111" class="contact-link"
+                  >+11 (000) 111-11-11</a
+                >
+              </li>
+            </ul>
+          </address>
+        </div>
       </div>
     </header>
 
@@ -60,7 +141,11 @@
           <h1 class="page-title hero-banner__title">
             Effective Solutions for Your Business
           </h1>
-          <button class="hero-banner__button" type="button" data-modal-open>
+          <button
+            class="hero-banner__button"
+            type="button"
+            data-modal-open="contact-form"
+          >
             Order Service
           </button>
         </div>
@@ -587,10 +672,13 @@
       </div>
     </footer>
 
-    <div class="overlay" data-modal>
+    <div class="overlay" data-modal="contact-form">
       <div class="modal">
-        <button class="modal__close-btn" data-modal-close>
-          <svg width="8" height="8" class="modal_close-icon">
+        <button
+          class="close-btn modal__close-btn"
+          data-modal-close="contact-form"
+        >
+          <svg width="8" height="8" class="close-btn__icon">
             <use href="./images/icons.svg#icon-close-btn"></use>
           </svg>
         </button>
