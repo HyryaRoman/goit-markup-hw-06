@@ -774,6 +774,12 @@ img {
   }
 }
 
+@media (min-width: 1440px) {
+  .team-member-list {
+    flex-wrap: nowrap;
+  }
+}
+
 .team-member {
   max-width: 264px;
   background-color: var(--white);
@@ -782,12 +788,6 @@ img {
     0 2px 1px 0 rgba(46, 47, 66, 0.08),
     0 1px 1px 0 rgba(46, 47, 66, 0.16),
     0 1px 6px 0 rgba(46, 47, 66, 0.08);
-}
-
-@media (min-width: 768px) {
-  .team-member {
-    width: calc((100% - 24px) / 2);
-  }
 }
 
 .team-member__photo {
