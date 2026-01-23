@@ -841,12 +841,27 @@ img {
   display: flex;
   flex-direction: column;
   flex-wrap: wrap;
-  gap: 48px 24px;
+  justify-content: center;
+  align-items: center;
+  gap: 48px;
+}
+
+@media (min-width: 768px) {
+  .portfolio-list {
+    flex-direction: row;
+    gap: 72px 24px;
+  }
 }
 
 .portfolio-project {
   max-width: 288px;
   transition: box-shadow var(--default-transition);
+}
+
+@media (min-width: 768px) {
+  .portfolio-project {
+    max-width: 356px;
+  }
 }
 
 .portfolio-project:hover,
