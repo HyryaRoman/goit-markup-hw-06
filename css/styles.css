@@ -684,8 +684,16 @@ img {
   gap: 72px;
 }
 
-.feature-list > li {
-  /* width: calc((100% - 24px * 3) / 4); */
+@media (min-width: 768px) {
+  .feature-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 72px 24px;
+  }
+
+  .feature-list > li {
+    width: calc((100% - 24px) / 2);
+  }
 }
 
 .feature-image {
@@ -711,6 +719,20 @@ img {
   letter-spacing: 0.02em;
   text-align: center;
   color: var(--navy-blue);
+}
+
+@media (min-width: 768px) {
+  .feature-title {
+    text-align: start;
+  }
+}
+
+.feature-description {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: var(--slate);
 }
 
 .team-section {
