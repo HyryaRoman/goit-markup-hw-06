@@ -835,14 +835,17 @@ img {
   fill: var(--cloud);
 }
 
+/* Portfolio =============================================================== */
+
 .portfolio-list {
   display: flex;
+  flex-direction: column;
   flex-wrap: wrap;
   gap: 48px 24px;
 }
 
 .portfolio-project {
-  width: calc((100% - 24px * 2) / 3);
+  max-width: 288px;
   transition: box-shadow var(--default-transition);
 }
 
