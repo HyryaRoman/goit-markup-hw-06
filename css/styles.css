@@ -117,6 +117,7 @@ img {
   .container {
     max-width: 1158px;
     margin: 0 auto;
+    padding: 0 15px;
   }
 }
 
@@ -853,6 +854,13 @@ img {
   }
 }
 
+@media (min-width: 1158px) {
+  .portfolio-list {
+    flex-direction: row;
+    gap: 48px 24px;
+  }
+}
+
 .portfolio-project {
   max-width: 288px;
   transition: box-shadow var(--default-transition);
@@ -860,7 +868,14 @@ img {
 
 @media (min-width: 768px) {
   .portfolio-project {
-    max-width: 356px;
+    max-width: 360px;
+    width: calc((100% - 24px) / 2);
+  }
+}
+
+@media (min-width: 1158px) {
+  .portfolio-project {
+    width: calc((100% - 24px * 2) / 3);
   }
 }
 
@@ -909,7 +924,7 @@ img {
 }
 
 .portfolio-project__title {
-  margin-bottom: 8px;
+  margin-bottom: 7px;
 }
 
 .page-footer {
