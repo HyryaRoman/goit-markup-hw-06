@@ -112,6 +112,7 @@ img {
   width: 100%;
   padding: 0 16px;
 }
+
 /* .container {
   max-width: 1158px;
   padding-left: 15px;
@@ -533,29 +534,46 @@ img {
   color: var(--ocean);
 }
 
-.section {
-  padding: 120px 0;
-}
+/* Hero banner ============================================================= */
 
 .hero-section {
   padding: 0;
 }
 
 .hero-banner {
-  max-width: 1440px;
+  /* max-width: 1440px; */
   background-image:
-    linear-gradient(var(--grey), var(--grey)), url("../images/hero.jpg");
+    linear-gradient(var(--grey), var(--grey)), url("../images/hero@1x.jpg");
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
-  padding: 188px 0;
+  padding: 72px 0;
+}
+
+@media (min-resolution: 2x) {
+  .hero-banner {
+    background-image:
+      linear-gradient(var(--grey), var(--grey)), url("../images/hero@2x.jpg");
+  }
 }
 
 .hero-banner__title {
   display: block;
+  max-width: 216px;
+  margin: 0 auto 72px;
+
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.11;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+/* .hero-banner__title {
+  display: block;
   max-width: 496px;
   margin: 0 auto 48px;
-}
+} */
 
 .hero-banner__button {
   display: block;
