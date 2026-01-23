@@ -932,6 +932,13 @@ img {
   margin-bottom: 7px;
 }
 
+/* Footer ================================================================== */
+
+/*
+.footer__subscribe-block {
+  width: 100%;
+} */
+
 .page-footer {
   padding: 100px 0;
   background-color: var(--navy-blue);
@@ -940,7 +947,10 @@ img {
 
 .page-footer-container {
   display: flex;
-  align-items: baseline;
+  flex-direction: column;
+  /* align-items: baseline; */
+  align-items: center;
+  justify-content: center;
 }
 
 .page-footer__section-title {
@@ -950,15 +960,27 @@ img {
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: var(--white);
+  text-align: center;
+}
+
+.footer__about-block {
+  /* margin-right: 120px; */
+  margin-bottom: 72px;
 }
 
 .page-footer__logo {
   display: block;
   margin-bottom: 16px;
+  text-align: center;
 }
 
 .page-footer__text {
-  max-width: 264px;
+  /* max-width: 264px; */
+}
+
+.footer__socials-block {
+  /* margin-right: 80px; */
+  margin-bottom: 72px;
 }
 
 .page-footer__socials {
@@ -989,26 +1011,20 @@ img {
   fill: var(--cloud);
 }
 
-.footer__about-block {
-  margin-right: 120px;
-}
-
-.footer__socials-block {
-  margin-right: 80px;
-}
-
 .footer__subscribe-block {
-  flex-grow: 2;
+  /* flex-grow: 2; */
+  width: 100%;
 }
 
 .subscribe-form {
   display: flex;
-  gap: 24px;
+  flex-direction: column;
+  gap: 16px;
 }
 
 .subscribe-form__email {
   flex-grow: 2;
-  max-width: 264px;
+  /* max-width: 264px; */
 }
 
 .subscribe-form__input:focus {
