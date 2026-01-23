@@ -126,6 +126,11 @@ img {
   padding: 96px 0;
 }
 
+.section-title {
+  text-align: center;
+  margin-bottom: 72px;
+}
+
 /* .section {
   padding: 120px 0;
 } */
@@ -671,25 +676,23 @@ img {
   box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
 }
 
-.team-section {
-  background-color: var(--cloud);
-}
-
-.section-title {
-  text-align: center;
-  margin-bottom: 72px;
-}
+/* Features ================================================================ */
 
 .feature-list {
   display: flex;
-  gap: 24px;
+  flex-direction: column;
+  gap: 72px;
 }
 
 .feature-list > li {
-  width: calc((100% - 24px * 3) / 4);
+  /* width: calc((100% - 24px * 3) / 4); */
 }
 
 .feature-image {
+  display: none;
+}
+
+/* .feature-image {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -698,10 +701,20 @@ img {
   background-color: var(--cloud);
   border: 1px solid var(--light-slate);
   border-radius: 4px;
-}
+} */
 
 .feature-title {
   margin-bottom: 8px;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.11;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: var(--navy-blue);
+}
+
+.team-section {
+  background-color: var(--cloud);
 }
 
 .team-member-list {
