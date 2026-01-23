@@ -583,7 +583,6 @@ img {
 }
 
 .hero-banner {
-  /* max-width: 1440px; */
   padding: 72px 0;
   background-image:
     linear-gradient(var(--grey), var(--grey)), url("../images/hero/320@1x.jpg");
@@ -617,6 +616,24 @@ img {
   }
 }
 
+@media (min-width: 1158px) {
+  .hero-banner {
+    max-width: 1440px;
+    padding: 188px 0;
+    background-image:
+      linear-gradient(var(--grey), var(--grey)),
+      url("../images/hero/1158@1x.jpg");
+  }
+}
+
+@media (min-width: 1158px) and (min-resolution: 2x) {
+  .hero-banner {
+    background-image:
+      linear-gradient(var(--grey), var(--grey)),
+      url("../images/hero/1158@2x.jpg");
+  }
+}
+
 .hero-banner__title {
   display: block;
   max-width: 216px;
@@ -638,11 +655,11 @@ img {
   }
 }
 
-/* .hero-banner__title {
-  display: block;
-  max-width: 496px;
-  margin: 0 auto 48px;
-} */
+@media (min-width: 1158px) {
+  .hero-banner__title {
+    margin-bottom: 48px;
+  }
+}
 
 .hero-banner__button {
   display: block;
