@@ -644,6 +644,7 @@ img {
   line-height: 1.11;
   letter-spacing: 0.02em;
   text-align: center;
+  color: var(--white);
 }
 
 @media (min-width: 768px) {
@@ -668,11 +669,6 @@ img {
   border: none;
   border-radius: 4px;
   box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
-}
-
-.page-title {
-  text-align: center;
-  color: var(--white);
 }
 
 .team-section {
