@@ -762,17 +762,32 @@ img {
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   gap: 72px;
 }
 
+@media (min-width: 768px) {
+  .team-member-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 64px 24px;
+  }
+}
+
 .team-member {
-  /* width: calc((100% - 24px * 3) / 4); */
+  max-width: 264px;
   background-color: var(--white);
   border-radius: 0 0 4px 4px;
   box-shadow:
     0 2px 1px 0 rgba(46, 47, 66, 0.08),
     0 1px 1px 0 rgba(46, 47, 66, 0.16),
     0 1px 6px 0 rgba(46, 47, 66, 0.08);
+}
+
+@media (min-width: 768px) {
+  .team-member {
+    width: calc((100% - 24px) / 2);
+  }
 }
 
 .team-member__photo {
