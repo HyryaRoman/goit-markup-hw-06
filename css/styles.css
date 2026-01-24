@@ -934,15 +934,19 @@ img {
 
 /* Footer ================================================================== */
 
-/*
-.footer__subscribe-block {
-  width: 100%;
-} */
+@media (min-width: 768px) {
+}
 
 .page-footer {
-  padding: 100px 0;
+  padding: 99px 0;
   background-color: var(--navy-blue);
   color: var(--cloud);
+}
+
+@media (min-width: 768px) {
+  .page-footer {
+    padding: 97px 0;
+  }
 }
 
 .page-footer-container {
@@ -951,6 +955,17 @@ img {
   /* align-items: baseline; */
   align-items: center;
   justify-content: center;
+}
+
+@media (min-width: 768px) {
+  .page-footer-container {
+    padding: 0 108px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 72px 24px;
+    align-items: baseline;
+    justify-content: flex-start;
+  }
 }
 
 .page-footer__section-title {
@@ -963,9 +978,21 @@ img {
   text-align: center;
 }
 
+@media (min-width: 768px) {
+  .page-footer__section-title {
+    text-align: start;
+  }
+}
+
 .footer__about-block {
   /* margin-right: 120px; */
   margin-bottom: 72px;
+}
+
+@media (min-width: 768px) {
+  .footer__about-block {
+    margin-bottom: 0;
+  }
 }
 
 .page-footer__logo {
@@ -974,13 +1001,25 @@ img {
   text-align: center;
 }
 
-.page-footer__text {
-  /* max-width: 264px; */
+@media (min-width: 768px) {
+  .page-footer__logo {
+    text-align: start;
+  }
+
+  .page-footer__text {
+    max-width: 264px;
+  }
 }
 
 .footer__socials-block {
   /* margin-right: 80px; */
   margin-bottom: 72px;
+}
+
+@media (min-width: 768px) {
+  .footer__socials-block {
+    margin-bottom: 0;
+  }
 }
 
 .page-footer__socials {
@@ -1022,9 +1061,22 @@ img {
   gap: 16px;
 }
 
+@media (min-width: 768px) {
+  .subscribe-form {
+    flex-direction: row;
+    gap: 24px;
+  }
+}
+
 .subscribe-form__email {
   flex-grow: 2;
   /* max-width: 264px; */
+}
+
+@media (min-width: 768px) {
+  .subscribe-form__email {
+    max-width: 264px;
+  }
 }
 
 .subscribe-form__input:focus {
@@ -1040,6 +1092,12 @@ img {
   line-height: 2;
   letter-spacing: 0.04em;
   color: var(--white);
+}
+
+@media (min-width: 768px) {
+  .subscribe-form__button {
+    margin: 0;
+  }
 }
 
 .subscribe-form__button:hover,
