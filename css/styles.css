@@ -431,11 +431,15 @@ img {
   width: 100%;
   padding: 24px 24px 40px 16px;
   background-color: var(--white);
-  transition: top var(--default-transition);
+  opacity: 0;
+  transition:
+    top var(--default-transition),
+    opacity var(--default-transition);
 }
 
 .mobile-nav__popup.is-open {
   top: 0;
+  opacity: 1;
 }
 
 .mobile-nav__close-btn {
@@ -1155,13 +1159,6 @@ img {
     visibility var(--default-transition);
 }
 
-@media (min-width: 768px) and (max-width: 1158px) {
-  .overlay {
-    align-items: flex-start;
-    padding-top: 96px;
-  }
-}
-
 .overlay.is-open {
   visibility: visible;
   opacity: 1;
@@ -1181,12 +1178,6 @@ img {
     0 1px 1px 0 rgba(0, 0, 0, 0.14),
     0 1px 3px 0 rgba(0, 0, 0, 0.12),
     0 2px 1px 0 rgba(0, 0, 0, 0.2);
-}
-
-@media (min-width: 768px) {
-  .modal {
-    padding: 72px 24px 24px;
-  }
 }
 
 .modal__close-btn {
