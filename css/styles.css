@@ -109,14 +109,14 @@ img {
 
 /* Container */
 .container {
-  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
   padding: 0 16px;
 }
 
 @media (min-width: 768px) {
   .container {
     max-width: 768px;
-    margin: 0 auto;
   }
 }
 
@@ -372,6 +372,7 @@ img {
   display: flex;
   padding: 16px;
   align-items: center;
+  justify-content: space-between;
   gap: 76px;
 }
 
@@ -379,6 +380,7 @@ img {
   .header-bar {
     padding: 0 16px;
     gap: 120px;
+    justify-content: flex-start;
   }
 }
 
@@ -391,7 +393,6 @@ img {
 /* Mobile navigation */
 
 .header__mobile-nav {
-  margin-left: auto;
 }
 
 @media (min-width: 768px) {
@@ -404,9 +405,10 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
-  border: none;
+  padding: 0;
   width: 24px;
   height: 24px;
+  border: none;
   background-color: transparent;
 }
 
