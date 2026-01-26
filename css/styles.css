@@ -431,17 +431,16 @@ img {
   top: -100%;
   left: 0;
   width: 100%;
-  padding: 24px 24px 40px 16px;
   background-color: var(--white);
-  opacity: 0;
-  transition:
-    top var(--default-transition),
-    opacity var(--default-transition);
+  transition: top var(--default-transition);
 }
 
-.mobile-nav__popup.is-open {
+.overlay.is-open .mobile-nav__popup {
   top: 0;
-  opacity: 1;
+}
+
+.mobile-nav__container {
+  padding: 24px 24px 40px 16px;
 }
 
 .mobile-nav__close-btn {
