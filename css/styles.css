@@ -817,6 +817,12 @@ img {
   color: var(--slate);
 }
 
+@media (min-width: 1158px) {
+  .feature-description {
+    font-weight: 400;
+  }
+}
+
 /* Team ==================================================================== */
 
 .team-section {
